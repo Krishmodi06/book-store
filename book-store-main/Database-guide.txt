@@ -1,0 +1,14 @@
+1 ) step 1 : 
+     create database book;
+
+2) step 2 :
+     use database book;
+     
+3) step 3 :
+     
+CREATE TABLE BOOKDATA (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    BOOKNAME VARCHAR(100) NOT NULL,
+    BOOKEDITION VARCHAR(100) NOT NULL,
+    BOOKPRICE FLOAT NOT NULL
+);
